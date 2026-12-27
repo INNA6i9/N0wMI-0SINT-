@@ -1,0 +1,5 @@
+allowed_paths:
+  - "."
+allowed_targets:
+  - "example.com"
+  - "127.0.0.1"

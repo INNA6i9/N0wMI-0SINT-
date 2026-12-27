@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "n0wmi-0sint"
+version = "1.0.0"
+description = "N0wMI 0SINT - Cross-platform autonomous terminal AI & OSINT agent"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.31.0",
+    "pyyaml>=6.0.1",
+]
+
+[project.scripts]
+n0wmi = "n0wmi_osint.main:main"
+
+[tool.setuptools.packages.find]
+include = ["n0wmi_osint*"]

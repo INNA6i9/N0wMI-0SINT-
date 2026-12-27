@@ -1,0 +1,7 @@
+blocked_commands:
+  - "rm -rf /"
+  - "mkfs"
+  - "shutdown"
+  - "reboot"
+blocked_targets:
+  - "gov"
