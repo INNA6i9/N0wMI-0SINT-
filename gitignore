@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.env
+allow.yaml
+out-of-scope.yaml
+.n0wmi/
+findings/
